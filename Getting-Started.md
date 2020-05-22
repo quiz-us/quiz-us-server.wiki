@@ -1,6 +1,8 @@
-# quiz-us-server onboarding (OSX)
+# quiz-us-server onboarding
 
 We use Rails for the server side API
+
+## OSX
 
 Install rbenv for managing ruby versions
 
